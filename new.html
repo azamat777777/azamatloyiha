@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+
+<style>
+  body{
+    background:black;
+    text-align:center;
+    margin-top:150px;
+    color:white;
+  }
+</style>
+
+</head>
+<body>
+
+<form onsubmit="return yubor()">
+  <p id="natija"></p>
+
+  Login <br>
+  <input type="text" id="login"><br><br>
+
+  Parol <br>
+  <input type="password" id="parol"><br><br>
+
+  <button>Kirish</button>
+</form>
+
+<script>
+function yubor(){
+  let natija = document.getElementById("natija");
+
+  if (login.value=="azamat" && parol.value=="qwerty"){
+    natija.innerText="To'g'ri";
+    natija.style.color="green";
+  } else {
+    natija.innerText="Xato";
+    natija.style.color="red";
+  }
+
+  return false;
+}
+</script>
+
+</body>
+</html>
